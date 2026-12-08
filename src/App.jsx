@@ -1,4 +1,6 @@
-import React, { useState } from 'react';
+import { useEffect, useState } from 'react';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import Lenis from 'lenis';
 import CustomCursor from './components/CustomCursor';
 import FullScreenNav from './components/FullScreenNav';
 import Navbar from './components/Navbar';
@@ -14,6 +16,16 @@ import useActiveSection from './hooks/useActiveSection';
 const AppContent = () => {
   const [loadingComplete, setLoadingComplete] = useState(false);
   useActiveSection();
+
+  useEffect(() => {
+    const lenis = new Lenis({ autoRaf: true });
+    lenis.on('scroll', ScrollTrigger.update);
+
+    return () => {
+      lenis.off('scroll', ScrollTrigger.update);
+      lenis.destroy();
+    };
+  }, []);
 
   return (
     <>
