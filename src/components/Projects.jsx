@@ -24,7 +24,7 @@ const PROJECTS = [
   },
   {
     num: "02",
-    title: "PostApp",
+    title: "Frame",
     role: "Full-Stack Development",
     year: "2026",
     type: "Social Feed Platform",
