@@ -1,5 +1,6 @@
 import HomeLeft from '../components/HomeLeft';
 import HomeRight from '../components/HomeRight';
+import ParticleLogo from '../components/ParticleLogo';
 
 const Home = () => {
   return (
@@ -19,7 +20,10 @@ const Home = () => {
 
       <HomeLeft />
       <div className="relative z-10 hidden h-3/5 w-px self-center bg-(--paper)/10 lg:block" />
-      <HomeRight />
+      {/* <HomeRight /> */}
+      <div className="relative z-10 w-full min-w-0 lg:w-1/2 lg:flex-1">
+        <ParticleLogo />
+      </div>
     </div>
   );
 };
