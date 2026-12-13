@@ -1,4 +1,3 @@
-import React from 'react';
 import Logo from '../assets/px4 main logo.svg';
 import MenuIcon from './MenuIcon';
 import Magnetic from './Magnetic';
