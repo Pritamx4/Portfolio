@@ -38,7 +38,7 @@ const HomeRight = () => {
         ref={containerRef}
         onMouseMove={handleMouseMove}
         onMouseLeave={handleMouseLeave}
-        className="group relative flex w-full max-w-[280px] sm:max-w-[320px] lg:max-w-[330px] xl:max-w-[350px] flex-col border border-(--paper)/15 bg-(--paper)/[0.02] p-3 sm:p-3.5 backdrop-blur-sm transition-all duration-300 hover:border-(--paper)/35 shadow-[0_20px_50px_rgba(0,0,0,0.6)]"
+        className="group relative flex w-full max-w-70 sm:max-w-[320px] lg:max-w-82.5 xl:max-w-87.5 flex-col border border-(--paper)/15 bg-(--paper)/2 p-3 sm:p-3.5 backdrop-blur-sm transition-all duration-300 hover:border-(--paper)/35 shadow-[0_20px_50px_rgba(0,0,0,0.6)]"
       >
         {/* Top Header Inside Frame */}
         <div className="flex items-center justify-between pb-2.5 border-b border-(--paper)/10 font-mono text-[9px] uppercase tracking-[0.2em] text-(--paper)/50">
