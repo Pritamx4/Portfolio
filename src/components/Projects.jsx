@@ -42,7 +42,7 @@ const PROJECTS = [
     type: "Next.js Web App",
     desc: "A fast, minimalist task management application built with Next.js App Router and Tailwind CSS, featuring streamlined task organization and responsive UI.",
     link: "https://taskflow-by-next.vercel.app/",
-    image: "",
+    image: "/projects/taskflow.png",
     tags: ["Next.js", "React", "Tailwind CSS", "Vercel"],
   },
   {
