@@ -41,7 +41,7 @@ const PROJECTS = [
     year: "2026",
     type: "Next.js Web App",
     desc: "A fast, minimalist task management application built with Next.js App Router and Tailwind CSS, featuring streamlined task organization and responsive UI.",
-    link: "https://to-do-list-delta-amber-46.vercel.app/",
+    link: "https://taskflow-by-next.vercel.app/",
     image: "/projects/taskflow.png",
     tags: ["Next.js", "React", "Tailwind CSS", "Vercel"],
   },
